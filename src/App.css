@@ -1,0 +1,415 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 0 20px;
+  background-color: #111827;
+  color: #F9FAFB;
+  font-size: large;
+}
+.login{
+  cursor: pointer;
+}
+.signup{
+  cursor: pointer;
+}
+.sideBar {
+  background-color: #1F2937;
+  width: 100%;
+  max-width: 13%;
+  height: 91vh;
+  color: #F9FAFB;
+  padding: 20px;
+}
+
+.sideBar ul li {
+  list-style: none;
+  margin-bottom: 20px;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: medium;
+
+}
+
+.welcome-section {
+  display: flex;
+
+}
+
+.registerSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+.loginSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.authForm {
+    border: 1px  solid #1F2937;
+    border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  max-width: 50%;
+  margin-top: -200px;
+  justify-content: flex-start;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+.authForm input {
+  margin-bottom: 20px;
+  padding: 5px;
+  font-size: medium;
+  width: 100%;
+  max-width: 50%;
+}
+
+.authForm label {
+  margin-top: 7px;
+  margin-bottom: 2px;
+  font-size: medium;
+  font-weight: 500;
+
+}
+.authForm button {
+  padding: 10px;
+  font-size: medium;
+  background-color: #111827;
+  color: #F9FAFB;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  max-width: 175px;
+  margin-bottom: 5px;
+}
+
+
+
+.authForm button:hover {
+  background-color: #374151;
+}
+.authForm h2 {
+  margin-bottom: 20px;
+  font-size: x-large;
+  font-weight: 600;
+
+}
+
+
+
+.addFirmSection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.addFirmForm{
+     border: 1px  solid #1F2937;
+    border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+  max-width: 50%;
+  margin-top: 0px;
+  justify-content: flex-start;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.addFirmForm input {
+  margin-bottom: 20px;
+  padding: 5px;
+  font-size: medium;
+  width: 100%;
+  max-width: 50%;
+}
+
+.addFirmForm label {
+  margin-top: 7px;
+  margin-bottom: 2px;
+  font-size: medium;
+  font-weight: 500;
+  width: 100%;
+  max-width: 50%;
+
+}
+.addFirmForm button {
+  padding: 10px;
+  font-size: medium;
+  background-color: #111827;
+  color: #F9FAFB;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  max-width: 175px;
+  margin-bottom: 5px;
+}
+.addFirmForm button:hover {
+  background-color: #374151;
+}
+
+.addFirmForm h2 {
+  margin-bottom: 20px;
+  font-size: x-large;
+  font-weight: 600;
+
+}
+.addProductForm {
+        border: 1px  solid #1F2937;
+        border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+    max-width: 50%;
+    margin-top: 0px;
+    justify-content: flex-start;
+        align-items: center;
+        padding-top: 30px;
+        padding-bottom: 30px;
+}
+.addProductForm input {
+    margin-bottom: 20px;
+    padding: 5px;
+    font-size: medium;
+    width: 100%;
+    max-width: 50%;
+}
+.addProductForm label {
+    margin-top: 7px;
+    margin-bottom: 2px;
+    font-size: medium;
+    font-weight: 500;
+    width: 100%;
+    max-width: 50%;
+}
+.addProductForm button {
+    padding: 10px;
+    font-size: medium;
+    background-color: #111827;
+    color: #F9FAFB;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 175px;
+    margin-bottom: 5px;
+}
+.addProductForm button:hover {
+    background-color: #374151;
+}
+.addProductForm h2 {
+    margin-bottom: 20px;
+    font-size: x-large;
+    font-weight: 600;
+}
+
+.addProductSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* category section */
+.categorySection {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.categoryDiv {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+    max-width: 50%;
+    margin-top: 0px;
+    justify-content: flex-start;
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 30px;
+        max-width: 200px;
+      
+
+}
+.vegDiv {
+   
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 12px;
+    
+    max-width: 150px;
+}
+.nonVegDiv {
+    
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+/*region section */
+.regionSection {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.regionDiv {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+    max-width: 50%;
+    margin-top: 0px;
+    justify-content: flex-start;
+        align-items: center;
+        padding-top: 20px;
+        padding-bottom: 30px;
+        max-width: 200px;
+}
+.southIndianDiv {
+   
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-top: 12px;
+    
+    max-width: 150px;
+}
+.northIndianDiv {
+    
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.chineseDiv {
+    
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.bakeryDiv {
+    
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.directionDiv {
+    
+   display: flex;
+   flex-direction: column;
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.innerDiv {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 200px;
+     padding-top: 12px;
+    align-items: center;
+    justify-content: flex-start;
+}
+.regionDiv{
+  width: 100%;
+ 
+  margin-left: 80px;
+}
+.regionSection {
+  width: 100%;
+  
+  flex-direction: row;
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Products table styles */
+.productTableWrapper {
+  width: 100%;
+  overflow-x: auto;
+  padding: 20px 0;
+}
+.productTable {
+  width: 70vw;
+  border-collapse: collapse;
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+.productTable th,
+.productTable td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: middle;
+}
+.productTable thead th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+.productTable tbody tr:hover {
+  background: #f9fafb;
+}
+.productImage {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.deleteButton {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.deleteButton:hover {
+  background: #dc2626;
+}
+.noProducts {
+  padding: 24px 16px;
+  text-align: center;
+  color: #6b7280;
+}
